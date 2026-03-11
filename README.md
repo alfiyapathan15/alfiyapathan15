@@ -48,7 +48,7 @@ Scikit-learn
 
 ## 📫 Connect With Me
 
-💼 LinkedIn: Add your LinkedIn link  
+💼 LinkedIn:https://www.linkedin.com/in/alfiya-pathan-bbb053288  
 💻 GitHub: https://github.com/alfiyapathan15  
 
 ---
